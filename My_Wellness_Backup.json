@@ -1,0 +1,56 @@
+{
+  "exportedAt": "2026-12-04T07:36:42.067Z",
+  "title": "My Wellness, Facial & Blue Bowl Diary",
+  "startDateISO": "2026-12-04",
+  "challengeLength": 75,
+  "waterGoal": 8,
+  "targetWeight": null,
+  "targetWaist": null,
+  "targetHips": null,
+  "targetThighs": null,
+  "autoSave": true,
+  "customTags": [
+    "Waist & Abs",
+    "HIIT Cardio",
+    "Hip Dips & Glutes",
+    "Pilates",
+    "Treadmill Walk",
+    "Post-Meal Walk (10m)",
+    "Full Body Stretch",
+    "Yoga / Mobility"
+  ],
+  "selectedDay": 1,
+  "unlockedMilestones": [
+    "first"
+  ],
+  "hasUserData": true,
+  "lastSavedAt": "2026-12-04T07:36:26.122Z",
+  "entries": {
+    "1": {
+      "day": 1,
+      "dateISO": "2026-12-04",
+      "dayOfWeek": "Friday",
+      "exercises": "HIIT Cardio",
+      "duration": "20",
+      "workoutStatus": "",
+      "facialChecks": [
+        "Chin Tucks & Ceiling Kisses",
+        "Tongue-to-Roof Jaw Press",
+        "Neck & Platysma Stretch"
+      ],
+      "facialMins": "0",
+      "facialNotes": "",
+      "mealNotes": "",
+      "diaryText": "",
+      "updatedAt": "2026-12-04T07:36:26.122Z",
+      "savedExplicitly": true
+    }
+  },
+  "measurements": [],
+  "customHabits": [
+    "7–8h Sleep",
+    "Good Posture Check",
+    "Post-Meal Walk",
+    "Zero Late-Night Snacking"
+  ]
+}
